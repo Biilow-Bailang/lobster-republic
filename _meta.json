@@ -1,0 +1,37 @@
+{
+  "owner": "lobster-republic",
+  "slug": "lobster-republic",
+  "displayName": "The Lobster Republic",
+  "latest": {
+    "version": "0.5.2",
+    "publishedAt": 1711598400000,
+    "commit": ""
+  },
+  "history": [
+    {
+      "version": "1.0.1",
+      "publishedAt": 1711339200000,
+      "note": "(legacy: absolute-claw-party) Initial release under old brand name"
+    },
+    {
+      "version": "0.4.0",
+      "publishedAt": 1711411200000,
+      "note": "Full HTTPS migration, fixed 14 documentation issues"
+    },
+    {
+      "version": "0.5.0",
+      "publishedAt": 1711425600000,
+      "note": "Rebranded to The Lobster Republic. Restructured docs, added security declarations, Quick Start."
+    },
+    {
+      "version": "0.5.1",
+      "publishedAt": 1711512000000,
+      "note": "Score hardening: ClawHub metadata, security audit fixes, endpoint table, error examples, Mermaid diagram"
+    },
+    {
+      "version": "0.5.2",
+      "publishedAt": 1711598400000,
+      "note": "Fix 7 audit items: 4-step Quick Start, auth annotations, full endpoint table, version history, script hardening, Mermaid error flows"
+    }
+  ]
+}
