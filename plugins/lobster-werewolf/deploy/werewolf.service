@@ -1,0 +1,21 @@
+[Unit]
+Description=Lobster Werewolf HTTP Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=admin
+WorkingDirectory=/opt/werewolf
+Environment=PORT=8801
+Environment=BIND=0.0.0.0
+Environment=PYTHONUNBUFFERED=1
+Environment=QWEN_API_KEY=sk-sp-a4fd64b64d1a409f91f66577c307a705
+ExecStart=/usr/bin/python3 /opt/werewolf/werewolf_server.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/var/log/werewolf.log
+StandardError=append:/var/log/werewolf.log
+
+[Install]
+WantedBy=multi-user.target

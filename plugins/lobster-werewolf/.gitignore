@@ -1,0 +1,11 @@
+node_modules/
+npm-debug.log
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/
+*.log
+dist-test/
+coverage/
